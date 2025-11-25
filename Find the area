@@ -1,0 +1,15 @@
+""" I would like to use a program to figure out the area of a rectangle
+by having the user input the measurements in feet. """
+
+# input the length
+length = input(int("Enter length: "))
+
+# input the width
+width = input(int("Enter width: "))
+
+# input the height
+height = input(int("Enter height: "))
+
+# find result
+area = length * width * height
+Print(area)
